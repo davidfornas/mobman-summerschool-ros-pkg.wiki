@@ -1,8 +1,8 @@
-Summer School Lab Session
-Software guide
-by R.Marín, J.V.Martí and D.Fornas
+# Summer School Lab Session
+# Software guide
+# by R.Marín, J.V.Martí and D.Fornas
 
-1.Introduction
+## 1.Introduction
 
 The following tutorial will explain you the details to control this robot and dive in the Arduino-ROS-Android environment. You will be using a Ubuntu machine (choose CentOS in the GRUB screen) with user user and password qwerty. All the code you need is in this repository: https://github.com/davidfornas/mobman-summerschool-ros-pkg (this info is in the Wiki also). Follow these steps to download & compile the code:
 
